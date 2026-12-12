@@ -53,16 +53,16 @@
   "bugs": "https://github.com/finom/check-imports/issues",
   "dependencies": {
     "chalk": "^6.0.1",
-    "commander": "^15.0.0",
+    "commander": "^15.1.0",
     "find-up": "^8.0.0",
-    "glob": "^13.0.6",
-    "minimatch": "^10.2.6",
+    "glob": "^15.0.0",
+    "minimatch": "^11.0.10",
     "ts-morph": "^28.0.0"
   },
   "devDependencies": {
-    "@biomejs/biome": "^2.5.15",
-    "@types/node": "^22.20.5",
-    "fast-check": "^4.10.2",
+    "@biomejs/biome": "^2.6.10",
+    "@types/node": "^22.20.7",
+    "fast-check": "^4.11.0",
     "typescript": "^7.0.2"
   }
 }
